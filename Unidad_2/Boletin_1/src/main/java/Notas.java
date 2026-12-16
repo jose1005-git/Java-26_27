@@ -6,6 +6,7 @@ public class Notas {
 
 
 /*
+ * CTRL + ALT + L PARA FORMATEAR EL CODIGO
  * Los nombres de las clases empiezan con mayúscula.
  *
  * En la carpeta src va el código que escribimos.
